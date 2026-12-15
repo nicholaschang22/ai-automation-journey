@@ -2,7 +2,7 @@ products = [
     {"name": "Coffee", "price": 3.5, "qty": 12},
     {"name": "Bagel", "price": 2.25, "qty": 6},
     {"name": "Juice", "price": 4, "qty": 3}
-    ]
+]
 
 subtotal = 0
 for item in products:
