@@ -1,0 +1,6 @@
+[
+    {"item": "Coffee", "qty": 12, "price": 3.50},
+    {"item": "Bagel", "qty": 6, "price": 2.25},
+    {"item": "Juice", "qty": 3, "price": 4.00},
+    {"item": "Muffin", "qty": 4, "price": 2.75}
+]
