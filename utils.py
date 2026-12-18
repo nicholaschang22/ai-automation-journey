@@ -19,8 +19,9 @@ def load_orders(path):
         orders = json.load(f)    
     return orders                
 
-print(line_total(3.50, 12))
-print(discount_rate(50, False))
-print(discount_rate(51, True))
-print(money(42))
-print(len(load_orders("orders.json")))
+if __name__ == "__main__":
+    print(line_total(3.50, 12))
+    print(discount_rate(50, False))
+    print(discount_rate(51, True))
+    print(money(42))
+    print(len(load_orders("orders.json")))

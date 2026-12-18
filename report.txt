@@ -1,0 +1,3 @@
+Sales Report
+Total Sales: $78.50
+Top item:  Coffee $42.00
